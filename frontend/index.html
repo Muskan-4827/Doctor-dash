@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Doctor Dashboard</h1>
+
+    <div class="tabs">
+        <button onclick="openTab('patients')">Patients</button>
+        <button onclick="openTab('search')">Search</button>
+        <button onclick="openTab('upload')">Upload</button>
+        <button onclick="openTab('media')">Media</button>
+        <button onclick="openTab('login')">Login</button>
+    </div>
+
+    <!-- PATIENT TAB -->
+    <div id="patients" class="tab">
+        <h2>Add Patient</h2>
+        <input id="name" placeholder="Name">
+        <input id="disease" placeholder="Disease">
+        <button onclick="addPatient()">Add</button>
+    </div>
+
+    <!-- SEARCH TAB -->
+    <div id="search" class="tab">
+        <h2>Search</h2>
+        <input id="searchInput" placeholder="Search name">
+        <button onclick="search()">Search</button>
+        <ul id="list"></ul>
+    </div>
+
+    <!-- UPLOAD TAB -->
+    <div id="upload" class="tab">
+        <h2>Upload Media</h2>
+        <input type="file" id="file">
+        <button onclick="upload()">Upload</button>
+    </div>
+
+    <!-- MEDIA TAB -->
+    <div id="media" class="tab">
+        <h2>Media Status</h2>
+        <button onclick="loadMedia()">Refresh</button>
+        <ul id="mediaList"></ul>
+    </div>
+
+    <!-- LOGIN TAB -->
+    <div id="login" class="tab">
+        <h2>Login</h2>
+        <input id="username" placeholder="Username">
+        <input id="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
